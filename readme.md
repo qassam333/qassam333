@@ -9,12 +9,10 @@
   ╚══▀▀═╝       ╚═╝
 ```
 
-### Alqasam Aljorn
-**Backend & Blockchain Developer · Game Dev · Founder @ O4 Studio**
+**Alqasam Aljorn**
+Backend · Blockchain · Game Dev · Founder @ O4 Studio
 
-[![Jordan](https://img.shields.io/badge/📍-Jordan-4A90D9?style=flat-square)](https://github.com/qassam333)
-[![IT Student](https://img.shields.io/badge/🎓-IT%20Student%20%40%20JUST-1a1a2e?style=flat-square)](https://github.com/qassam333)
-[![O4 Studio](https://img.shields.io/badge/🎮-O4%20Studio-0d0d0d?style=flat-square&logo=unrealengine)](https://github.com/qassam333)
+`Jordan` `IT @ JUST` `Final semester` `Arch + Hyprland`
 
 </div>
 
@@ -22,9 +20,10 @@
 
 ```python
 class Alqasam:
-    role       = ["Backend Developer", "Blockchain Developer", "Game Developer"]
+    roles      = ["Backend Developer", "Blockchain Developer", "Game Developer"]
+    past       = ["Cybersecurity", "CTF Player", "Unity Dev"]
     focus      = ["Solidity", "FastAPI", "Unreal Engine 5"]
-    building   = ["TrustChain — blockchain certificate verification system",
+    building   = ["TrustChain — blockchain certificate verification",
                   "T&C Summarizer — browser extension + AI backend",
                   "AFTERFALL — post-apocalyptic UE5 game @ O4 Studio"]
     status     = "Final semester. Shipping things."
@@ -32,16 +31,53 @@ class Alqasam:
 
 ---
 
-## 🔨 Projects
+## Skills
+
+### Languages
+
+| | |
+|---|---|
+| `Python` | ████████████████████░░░ 88% |
+| `C / C++` | ██████████████████░░░░░ 75% |
+| `Solidity` | ████████████████░░░░░░░ 65% |
+| `JavaScript` | ███████████████░░░░░░░░ 60% |
+| `C#` | ██████████████░░░░░░░░░ 55% |
+
+### Engines
+
+| | |
+|---|---|
+| `Unreal Engine 5` | ███████████████░░░░░░░░ 60% |
+| `Unity` | ███████████░░░░░░░░░░░░ 45% |
+
+### Security (past life)
+
+| | |
+|---|---|
+| `CTF / Pentesting` | █████████████████░░░░░░ 70% |
+
+---
+
+## Roles
+
+| ⛓ Blockchain Dev | ⚡ Backend Dev | 🎮 Game Dev | 🔐 Security (past) |
+|---|---|---|---|
+| Solidity · Polygon · IPFS | FastAPI · MongoDB · JWT | UE5 · Unity · C++ | CTF · Pentest · OSINT |
+
+---
+
+## Projects
 
 ### 🔗 TrustChain *(Graduation Project)*
-> Blockchain-based academic certificate verification system — universities issue, employers verify, nobody fakes.
+> Blockchain-based academic certificate verification — universities issue, employers verify, nobody fakes.
 
-- Universities register with admin approval → issue tamper-proof certificates stored on **IPFS (Pinata)** with hashes recorded on **Polygon**
-- Employers verify certificates via **QR code scanning** — CIDs are encrypted inside QR codes so retrieval is gated through TrustChain's backend, not raw IPFS
-- Certificate revocation handled at the **smart contract level** — because deleting from IPFS is practically impossible
-- Backend: **FastAPI + MongoDB (async Motor)** · JWT auth with role-based access · bcrypt hashing
-- Responsible for blockchain architecture + entire backend; team of 4 (2 backend, 2 frontend)
+- Universities register with admin approval → certificates stored on **IPFS (Pinata)**, hashes on **Polygon**
+- Employers verify via **QR codes** — CIDs are encrypted so retrieval is gated through TrustChain's backend
+- Revocation handled at the **smart contract level** — IPFS deletion is practically impossible
+- Backend: **FastAPI + MongoDB (Motor)** · JWT auth · bcrypt · role-based access
+- Led blockchain + backend architecture · team of 4 (2 backend, 2 frontend)
+
+`FastAPI` `Solidity` `MongoDB` `Polygon` `IPFS` `Pinata` `JWT` `Motor`
 
 ---
 
@@ -50,10 +86,11 @@ class Alqasam:
 
 [![Repo](https://img.shields.io/badge/GitHub-T--Csummarizer-181717?style=flat-square&logo=github)](https://github.com/qassam333/T-Csummarizer)
 
+- Safety rating (1–10) + plain-English summary + severity-ranked flags
 - **Extension** — Manifest V3, Chrome + Firefox
-- **Backend** — FastAPI on Render
-- **AI** — Google Gemini 2.5 Flash
-- Returns a safety rating (1–10), plain-English summary, and severity-ranked flags
+- **Backend** — FastAPI on Render · **AI** — Google Gemini 2.5 Flash
+
+`Manifest V3` `FastAPI` `Gemini 2.5` `Chrome` `Firefox` `Python`
 
 ---
 
@@ -62,35 +99,38 @@ class Alqasam:
 
 [![Repo](https://img.shields.io/badge/GitHub-AFTERFALL-181717?style=flat-square&logo=github)](https://github.com/qassam333/AFTERFALL)
 
-- Built in **Unreal Engine 5** — Nanite, Lumen, Blueprints + C++
-- Solo dev under O4 Studio
+- Solo dev under O4 Studio — Nanite, Lumen, Blueprints + C++
+
+`Unreal Engine 5` `Blueprints` `C++` `Nanite` `Lumen`
 
 ---
 
-### 🧠 CTF & Security
-> Old life. Still useful.
+### 🔐 CTF & Security *(past life)*
+> Web exploitation, cryptography, OSINT. Still useful. Never fully left.
 
-- Competed in CTF challenges — web exploitation, cryptography, OSINT
-- Cybersecurity background before the pivot to backend and blockchain
-- Tools: Wireshark, Burp Suite, Linux (daily driver — Arch + Hyprland)
+- Cybersecurity background before the pivot to backend & blockchain
+- Tools: Wireshark, Burp Suite, Linux
+
+`Burp Suite` `Wireshark` `OSINT` `Cryptography` `Web Exploitation`
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 ```
-Languages     Python · Solidity · C++ · JavaScript · C · C#
+Languages     Python · Solidity · C++ · C# · JavaScript · C
 Backend       FastAPI · REST APIs · JWT · Motor (async MongoDB)
 Blockchain    Solidity · Polygon · IPFS · Pinata · Smart Contracts
-Game Dev      Unreal Engine 5 · Blueprints · C++
+Game Dev      Unreal Engine 5 · Unity · Blueprints · C++
 Browser       Manifest V3 · Chrome Extensions · Firefox Add-ons
+Security      Burp Suite · Wireshark · CTF · OSINT · Pentesting
 Systems       TCP · Multi-threaded servers · Distributed systems
 OS            Arch Linux · Hyprland · Windows
 ```
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -104,7 +144,7 @@ OS            Arch Linux · Hyprland · Windows
 
 ## 🏢 O4 Studio
 
-> Independent game development studio. Currently in stealth — AFTERFALL is the first project.
+> Independent game development studio. AFTERFALL is the first project.
 
 Building games that actually mean something.
 
@@ -113,7 +153,5 @@ Building games that actually mean something.
 <div align="center">
 
 *"not alive"* — but the commits say otherwise.
-
-[![GitHub](https://img.shields.io/badge/github-qassam333-181717?style=flat-square&logo=github)](https://github.com/qassam333)
 
 </div>
